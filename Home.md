@@ -1,4 +1,16 @@
-Welcome to the commentative wiki!
+Welcome to the commentative wiki! If you're not sure what you're looking at, it's worth starting with the [slides from the Hack the Press demo](https://github.com/Commentative/commentative/blob/master/docs/Commentative%20slides.pdf).
+
+## Aims
+
+Commentative came out of a discussion about how people  interact when they want to share content, and share their thoughts about that content. 
+
+Commentative aims to help those interactions by doing three things differently:
+* **Frictionless:** We're trying to help people have a conversation. Logging in, installing plugins, dismissing pop-ups don't.
+* **Open:** People don't limit their conversations about content to specific websites or content types. 
+* **Friendly:** A URL is shared between people who already know each other. So no infectious toxicity.
+
+
+## Technical information
 
 
 ## Things we should do in future
