@@ -1,5 +1,7 @@
 Welcome to the commentative wiki! If you're not sure what you're looking at, it's worth starting with the [slides from the Hack the Press demo](https://github.com/Commentative/commentative/blob/master/docs/Commentative%20slides.pdf).
 
+You can also take a look at our [initial prototype](https://www.figma.com/proto/khs6bCrKkWeTLsmzmFcWuj/Commentative-prototype?node-id=1%3A899&viewport=129%2C120%2C0.3731025755405426&scaling=scale-down)
+
 ## Aims
 
 Commentative came out of a discussion about how people  interact when they want to share content, and share their thoughts about that content. 
